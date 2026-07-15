@@ -7,7 +7,6 @@ class Student:
         self.marks = marks
         self.calculate_grade()
 
-    # Calculate grade
     def calculate_grade(self):
         if self.marks >= 90:
             self.grade = "A+"
@@ -22,9 +21,8 @@ class Student:
         else:
             self.grade = "Fail"
 
-    # Add student
     def add_student(self):
-        # Check unique roll number
+        
         for s in student:
             if s.rollNo == self.rollNo:
                 print("Roll Number already exists!")
@@ -33,7 +31,7 @@ class Student:
         student.append(self)
         print("Student added successfully!")
 
-    # Display one student
+  
     def display(self):
         print("--------------------------------")
         print("Roll No :", self.rollNo)
@@ -42,7 +40,7 @@ class Student:
         print("Grade   :", self.grade)
         print("--------------------------------")
 
-    # View all students
+    
     @staticmethod
     def view_student():
         if not student:
@@ -52,7 +50,7 @@ class Student:
         for s in student:
             s.display()
 
-    # Search by roll number
+   
     @staticmethod
     def search_student(rollNo):
         for s in student:
@@ -61,7 +59,7 @@ class Student:
                 return
         print("Student not found.")
 
-    # Update marks
+    
     @staticmethod
     def update_marks(rollNo, new_marks):
         if new_marks < 0 or new_marks > 100:
@@ -77,7 +75,7 @@ class Student:
 
         print("Student not found.")
 
-    # Delete student
+    
     @staticmethod
     def delete_student(rollNo):
         for s in student:
@@ -88,7 +86,7 @@ class Student:
 
         print("Student not found.")
 
-    # Display topper
+    
     @staticmethod
     def display_topper():
         if not student:
